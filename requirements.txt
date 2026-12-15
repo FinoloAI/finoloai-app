@@ -1,0 +1,22 @@
+# Analytics engine from FinoloAI/finoloai-ml (tarball, so no git is needed in Docker).
+# Bump the tag here when a new engine version is released.
+finolo-engine @ https://github.com/FinoloAI/finoloai-ml/archive/refs/tags/v0.1.0.tar.gz
+
+fastapi==0.165.0
+uvicorn[standard]==0.55.0
+SQLAlchemy==2.1.9
+alembic==1.20.1
+psycopg[binary]==3.3.9
+pydantic[email]==2.14.4
+pydantic-settings==2.16.3
+argon2-cffi==25.1.0
+PyJWT==2.15.1
+cryptography==50.0.2
+slowapi==0.1.10
+httpx==0.29.0
+pyotp==2.12.2
+yfinance==1.7.0
+pandas==2.3.3
+numpy==2.5.5
+arch==9.0.0
+scikit-learn==1.9.1
