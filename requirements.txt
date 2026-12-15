@@ -1,6 +1,6 @@
 # Analytics engine from FinoloAI/finoloai-ml (tarball, so no git is needed in Docker).
 # Bump the tag here when a new engine version is released.
-finolo-engine @ https://github.com/FinoloAI/finoloai-ml/archive/refs/tags/v0.1.0.tar.gz
+finolo-engine @ https://github.com/FinoloAI/finoloai-ml/archive/refs/tags/v0.1.1.tar.gz
 
 fastapi==0.165.0
 uvicorn[standard]==0.55.0
