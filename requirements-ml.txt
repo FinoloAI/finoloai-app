@@ -1,0 +1,2 @@
+# Optional: TensorFlow enables the LSTM model variants in the Strategy Lab.
+tensorflow-cpu==2.21.0
